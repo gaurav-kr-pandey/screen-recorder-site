@@ -3,143 +3,647 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Screen Recorder — 4K Capture, System Audio &amp; Multi-Cut Trim</title>
-  <meta name="description" content="Native macOS 15+ screen recorder. Record any display, single app, or region up to 4K with built-in system audio, microphone, selfie camera, and non-destructive multi-cut trim. Free 30-day full trial, one-time lifetime unlock, no subscription." />
+  <title>Screen Recorder — 4K Capture, iPhone Continuity Camera, System Audio &amp; Multi-Cut Trim</title>
+  <meta name="description" content="Native macOS 15+ screen recorder. Capture any display, isolate one app, or record a region up to 4K with iPhone Continuity Camera (Handoff), native system audio, mic, smart presets, and non-destructive multi-cut trim. Free 30-day full trial, one-time lifetime unlock, no subscription." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Screen Recorder — Record in Crisp 4K. Trim Pauses. Own It Forever." />
-  <meta property="og:description" content="Native macOS 15+ menu-bar recorder with system audio, mic, selfie camera, and non-destructive multi-cut trim. Free 30-day full trial. One-time lifetime unlock, zero subscriptions." />
+  <meta property="og:description" content="Native macOS 15+ menu-bar screen recorder with iPhone Continuity Camera, native system audio, multi-cut trim, and custom presets. Free 30-day trial, no subscription." />
   <meta property="og:url" content="https://gaurav-kr-pandey.github.io/screen-recorder-site/" />
   <meta property="og:image" content="https://gaurav-kr-pandey.github.io/screen-recorder-site/assets/hero-4k.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Screen Recorder — 4K Capture, System Audio &amp; Multi-Cut Trim" />
-  <meta name="twitter:description" content="Native macOS 15+ screen recorder. 100% local, zero watermarks, free 30-day full trial, one-time unlock." />
+  <meta name="twitter:title" content="Screen Recorder — Native 4K Capture &amp; Multi-Cut Trim for Mac" />
+  <meta name="twitter:description" content="Use iPhone Continuity Camera in 4K, record system audio without virtual drivers, cut pauses non-destructively, and stay 100% local." />
   <meta name="twitter:image" content="https://gaurav-kr-pandey.github.io/screen-recorder-site/assets/hero-4k.jpg" />
   <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="./">
-      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-        <rect width="32" height="32" rx="8" fill="#0d4b54" />
-        <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 7H7v5M20 7h5v5M25 20v5h-5M12 25H7v-5" />
-        </g>
-        <circle cx="16" cy="16" r="4.4" fill="#ff453a" />
-      </svg>
-      Screen Recorder
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a>
-      <a href="./support/">Support</a>
-      <a href="./privacy/">Privacy</a>
-    </nav>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0d4b54" />
+          <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 7H7v5M20 7h5v5M25 20v5h-5M12 25H7v-5" />
+          </g>
+          <circle cx="16" cy="16" r="4.4" fill="#ff453a" />
+        </svg>
+        Screen Recorder
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#tutorials">Tutorials</a>
+        <a href="#pricing">Pricing</a>
+        <a href="./tutorials/">Guides</a>
+        <a href="./support/">Support</a>
+        <a href="./privacy/">Privacy</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">☀️</button>
+        <a class="btn-sm" href="https://apps.apple.com/us/app/id6826491589?mt=12">Free 30-Day Trial</a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <p class="eyebrow"><span class="eyebrow-dot"></span> Native macOS 15+ · Mac App Store</p>
-    <h1>Record your Mac in crisp 4K.<br />Trim pauses. Own it forever.</h1>
-    <p class="lead">Screen Recorder lives cleanly in your menu bar. Capture a display, isolate a single app, or select a region with native system audio, microphone, and a movable selfie camera — then cut out mistakes non-destructively and export a local MP4.</p>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow"><span class="rec-dot"></span> Native macOS 15+ · Pure Swift &amp; ScreenCaptureKit</p>
+        <h1>Record Your Mac in <span class="grad-text">Crisp 4K.</span><br />Trim Pauses. Own It Forever.</h1>
+        <p class="lead">Everything you need for polished product demos, tutorials, courses, and bug reports — right from your menu bar. Capture any screen, isolate a single app, use your iPhone as a wireless 4K Continuity Camera &amp; mic, record native system audio without drivers, and cut mistakes non-destructively.</p>
 
-    <div class="cta-row">
-      <a class="btn-primary" href="https://apps.apple.com/us/app/id6826491589?mt=12">Download Free on Mac App Store</a>
-      <a class="btn-secondary" href="./support/">Support &amp; FAQ</a>
-    </div>
-
-    <div class="trust-strip">
-      <span>Free 30-day full trial</span>
-      <span>No subscription</span>
-      <span>Zero watermarks</span>
-      <span>No virtual audio drivers</span>
-      <span>Apple “Data Not Collected”</span>
-    </div>
-
-    <div class="hero-shot">
-      <img src="./assets/hero-4k.jpg" alt="Screen Recorder menu bar 4K capture preview on macOS" width="1600" height="1000" />
-    </div>
-
-    <div class="metrics" aria-label="Measured performance">
-      <div class="metric"><strong>Up to 4K</strong><span>Native H.264 MP4 &amp; AAC export</span></div>
-      <div class="metric"><strong>~90 MB RAM</strong><span>Measured in 2-hour 4K soak test</span></div>
-      <div class="metric"><strong>~4.4% CPU</strong><span>Pure Swift &amp; ScreenCaptureKit</span></div>
-      <div class="metric"><strong>100% Local</strong><span>No cloud uploads, no account</span></div>
-    </div>
-
-    <section aria-label="Workflow preview">
-      <div class="gallery-two">
-        <figure class="gallery-card">
-          <img src="./assets/trim-4k.jpg" alt="Non-destructive multi-cut timeline trimming in Screen Recorder" width="1600" height="1000" loading="lazy" />
-          <figcaption><strong>Cut out pauses &amp; retakes</strong> — mark multiple moments to remove while your original file stays untouched.</figcaption>
-        </figure>
-        <figure class="gallery-card">
-          <img src="./assets/isolation-pip.jpg" alt="Single app isolation and circular selfie camera overlay" width="1600" height="1000" loading="lazy" />
-          <figcaption><strong>Isolate one app cleanly</strong> — hide desktop clutter and add a movable circular or rounded camera bubble.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="features" aria-labelledby="features-heading">
-      <h2 id="features-heading">Built for walkthroughs, tutorials &amp; bug reports</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>Isolate One App Cleanly</h3>
-          <p>Record all windows of a single app across displays while automatically excluding desktop clutter and notifications — or capture a full screen or custom region.</p>
-        </article>
-        <article class="card">
-          <h3>System Audio &amp; Mic Built In</h3>
-          <p>Capture Mac audio, your microphone, both, or neither using native ScreenCaptureKit — with zero third-party kernel extensions or virtual audio drivers.</p>
-        </article>
-        <article class="card">
-          <h3>Movable Selfie Camera</h3>
-          <p>Add a circular or rounded-square webcam overlay, drag and resize it right where you want, and keep viewers engaged during demos and presentations.</p>
-        </article>
-        <article class="card">
-          <h3>Non-Destructive Multi-Cut Trim</h3>
-          <p>Pause, resume, and live-mute during capture. Right after stopping, remove multiple pauses or false starts and preview the clean cut while your original stays untouched.</p>
-        </article>
-        <article class="card">
-          <h3>100% Local &amp; Private</h3>
-          <p>No sign-in, no cloud upload, no telemetry, and no ad SDKs. Choose your own local recording folder and export directly to Finder or the native macOS Share menu.</p>
-        </article>
-        <article class="card">
-          <h3>Lightweight Native macOS</h3>
-          <p>Engineered specifically for macOS 15 Sequoia and newer using Apple silicon-friendly hardware encoding — fast startup, tiny footprint, and zero Electron bloat.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="pricing" aria-labelledby="pricing-heading">
-      <h2 id="pricing-heading">Honest pricing. Zero subscriptions.</h2>
-      <div class="pricing-grid">
-        <div class="price-card">
-          <h3>30-Day Full Trial</h3>
-          <div class="price-value">Free</div>
-          <p class="price-note">Every feature unlocked for 30 full days. No auto-renewal.</p>
-          <ul>
-            <li>Up to 4K capture, system audio, mic &amp; camera</li>
-            <li>Multi-cut non-destructive trim &amp; MP4 export</li>
-            <li>Zero watermarks &amp; zero recording time limits</li>
-            <li>Saved recordings always remain accessible in Finder</li>
-          </ul>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://apps.apple.com/us/app/id6826491589?mt=12">Download Free on Mac App Store</a>
+          <a class="btn-secondary" href="#walkthrough">Watch 30s Walkthrough</a>
+          <a class="btn-secondary" href="#tutorials">Interactive Tutorials</a>
         </div>
-        <div class="price-card featured">
-          <h3>Lifetime Screen Recorder Unlock</h3>
-          <div class="price-value">$14.99</div>
-          <p class="price-note">One-time Mac App Store purchase. Pay once, own forever.</p>
-          <ul>
-            <li>Permanent unlimited recording, editing &amp; export</li>
-            <li>Supports Apple Family Sharing</li>
-            <li>No monthly or yearly fees ever</li>
-            <li>Managed securely through your Apple Account</li>
-          </ul>
+
+        <div class="trust-pills">
+          <span>Free 30-day full trial</span>
+          <span>No subscription</span>
+          <span>Zero watermarks</span>
+          <span>iPhone Continuity Camera &amp; Mic</span>
+          <span>No virtual audio drivers</span>
+          <span>Apple “Data Not Collected”</span>
+        </div>
+
+        <div id="walkthrough" class="video-frame" data-reveal>
+          <div class="window-chrome">
+            <div class="traffic"><span></span><span></span><span></span></div>
+            <span>Screen Recorder — 30-Second Voiced Walkthrough (1080p)</span>
+            <span class="sim-pill">Sound On Recommended</span>
+          </div>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" poster="./assets/hero-4k.jpg">
+              <source src="./assets/walkthrough-1080p.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+        </div>
+
+        <div class="metrics-strip" data-reveal>
+          <div class="metric-tile">
+            <strong>Up to 4K</strong>
+            <span>30 fps H.264 MP4 · Zero upscaling</span>
+          </div>
+          <div class="metric-tile">
+            <strong>~90 MB RAM</strong>
+            <span>Measured in 2-hour 4K soak test</span>
+          </div>
+          <div class="metric-tile">
+            <strong>~4.4% CPU</strong>
+            <span>Native Swift — zero Electron bloat</span>
+          </div>
+          <div class="metric-tile">
+            <strong>100% Local</strong>
+            <span>Offline by design · No cloud account</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ANIMATED FEATURES -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">Every Feature, Built Native</p>
+          <h2>Click and test every workflow right here.</h2>
+          <p class="lead">Every tool inside Screen Recorder is engineered around Apple’s native macOS 15 frameworks — fast, predictable, private, and completely self-contained.</p>
+        </div>
+
+        <div class="feature-stack">
+          <!-- STAGE 1: CAPTURE MODES -->
+          <article class="feature-stage" data-reveal>
+            <div class="stage-copy">
+              <div class="stage-badge">01 · Precision Capture (Up to 4K)</div>
+              <h3>Record a Display, Isolate One App, or Select a Region.</h3>
+              <p>Preview your exact capture scope before pressing Record. Single App mode captures every window of your chosen app across connected displays while automatically excluding messy desktops, wallpapers, and notifications.</p>
+              <ul class="check-list">
+                <li>1080p default with 1440p and 4K ceilings at 30 fps SDR</li>
+                <li>Preserves true source dimensions &amp; aspect ratio — never upscales or silently downgrades</li>
+                <li>Live capture preview confirms exactly what viewers will see</li>
+              </ul>
+              <div class="stage-controls" role="group" aria-label="Capture mode demo">
+                <button class="chip-btn" type="button" data-capture-mode="screen">Full Display</button>
+                <button class="chip-btn active" type="button" data-capture-mode="app">Single App Isolation</button>
+                <button class="chip-btn" type="button" data-capture-mode="region">Custom Region</button>
+              </div>
+            </div>
+            <div class="stage-demo">
+              <div class="sim-canvas">
+                <div class="sim-bar">
+                  <span>macOS Capture Preview</span>
+                  <span class="sim-pill">ScreenCaptureKit</span>
+                </div>
+                <div id="sim-desktop" class="desktop-sim mode-app">
+                  <div class="sim-clutter"><strong>Desktop Clutter</strong><br />Downloads · Slack · Notes</div>
+                  <div class="sim-notif">New Message — Hidden</div>
+                  <div class="sim-target-app">
+                    <strong style="font-size:13px;">Demo Workspace</strong>
+                    <p style="font-size:11.5px;color:#48646e;margin:6px 0 10px;">Clean isolated app window captured across displays.</p>
+                    <div style="display:flex;gap:8px;">
+                      <span style="padding:4px 8px;border-radius:6px;background:#0d7c86;color:#fff;font-size:10.5px;font-weight:700;">4K Crisp Text</span>
+                      <span style="padding:4px 8px;border-radius:6px;background:#e2f2f4;color:#0d4b54;font-size:10.5px;font-weight:700;">No Desktop Noise</span>
+                    </div>
+                  </div>
+                  <div class="sim-region-box"></div>
+                </div>
+                <div class="sim-readout">
+                  <span id="sim-capture-readout">Single App Isolated · All windows of Demo Workspace · Desktop hidden</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STAGE 2: IPHONE CONTINUITY CAMERA (HANDOFF) & SELFIE OVERLAY -->
+          <article class="feature-stage reverse" data-reveal>
+            <div class="stage-copy">
+              <div class="stage-badge">02 · iPhone Continuity Camera &amp; Selfie Overlay</div>
+              <h3>Use Your iPhone in 4K Wirelessly — No Cables, No Companion App.</h3>
+              <p>Screen Recorder natively supports Apple <strong>Continuity Camera (Handoff)</strong> alongside your Mac’s built-in camera and external USB webcams. Place your iPhone near your Mac and pick it straight from the Camera and Microphone menus for studio-grade 4K presenter video and crisp voice.</p>
+              <ul class="check-list">
+                <li>Works wirelessly via native macOS Continuity Camera — zero third-party phone apps or drivers</li>
+                <li>Switch between Circle and Rounded-Square overlay shapes</li>
+                <li>Resize, toggle Mirror, and drag anywhere across displays — before or during recording</li>
+              </ul>
+              <div class="stage-controls" role="group" aria-label="Selfie camera demo">
+                <button class="chip-btn active" type="button" data-pip-action="circle">Circle</button>
+                <button class="chip-btn" type="button" data-pip-action="rounded">Rounded</button>
+                <button class="chip-btn" type="button" data-pip-action="size">Resize</button>
+                <button class="chip-btn" type="button" data-pip-action="mirror">Mirror</button>
+                <button class="chip-btn" type="button" data-pip-action="move">Move Corner</button>
+              </div>
+            </div>
+            <div class="stage-demo">
+              <div class="sim-canvas">
+                <div class="sim-bar">
+                  <span>Continuity Camera Handoff</span>
+                  <span class="sim-pill">iPhone 4K + Mic Ready</span>
+                </div>
+                <div class="handoff-stage">
+                  <div class="iphone-mock">
+                    <div class="iphone-lens"></div>
+                    <strong>Your iPhone</strong>
+                    <span>4K Camera + Mic</span>
+                  </div>
+                  <div class="beam-col" aria-hidden="true">
+                    <div class="beam-waves"><span></span><span></span><span></span></div>
+                    <span style="font-size:10px;color:#79f2e1;font-weight:700;">Handoff</span>
+                  </div>
+                  <div class="mac-pip-screen">
+                    <div class="slide-lines">
+                      <span style="width:55%;"></span>
+                      <span style="width:82%;"></span>
+                      <span style="width:68%;"></span>
+                      <span style="width:45%;"></span>
+                    </div>
+                    <div id="sim-pip" class="pip-bubble">
+                      <img src="./assets/presenter.jpg" alt="Presenter selfie overlay via iPhone Continuity Camera" />
+                    </div>
+                  </div>
+                </div>
+                <div class="sim-readout">
+                  <span id="sim-pip-status">iPhone 4K Continuity · Circle · Medium · True View</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STAGE 3: SYSTEM AUDIO & MIC -->
+          <article class="feature-stage" data-reveal>
+            <div class="stage-copy">
+              <div class="stage-badge">03 · Native Audio Engine</div>
+              <h3>System Audio + Any Microphone. Zero Virtual Drivers.</h3>
+              <p>Forget wrestling with BlackHole, Loopback, or broken audio routing. Screen Recorder captures crisp Mac system audio and your chosen microphone — built-in, AirPods, USB studio mic, or iPhone Continuity Microphone — natively with frame-accurate sync.</p>
+              <ul class="check-list">
+                <li>Mix System Audio, Microphone, Both, or Neither in one click</li>
+                <li>Live microphone input level meter confirms voice pickup before recording</li>
+                <li>Live Mic Mute toggles narration instantly mid-recording without pausing video</li>
+              </ul>
+              <div class="stage-controls">
+                <button id="sim-mic-mute" class="chip-btn" type="button">Live Mute Mic</button>
+                <button id="sim-mic-source" class="chip-btn" type="button">Switch Mic Source</button>
+              </div>
+            </div>
+            <div class="stage-demo">
+              <div class="sim-canvas">
+                <div class="sim-bar">
+                  <span>Dual-Track Synchronized AAC</span>
+                  <span class="sim-pill">Zero Virtual Drivers</span>
+                </div>
+                <div class="audio-tracks">
+                  <div class="audio-card">
+                    <div class="audio-top">
+                      <span>Mac System Audio</span>
+                      <span style="color:#5eead4;">Active · Stereo 48 kHz</span>
+                    </div>
+                    <div class="wave-bars"></div>
+                  </div>
+                  <div id="sim-mic-card" class="audio-card">
+                    <div class="audio-top">
+                      <span>Microphone Input</span>
+                      <span id="sim-mic-label" style="color:#fbbf24;">iPhone Continuity Mic · Live</span>
+                    </div>
+                    <div class="wave-bars mic"></div>
+                  </div>
+                </div>
+                <div class="sim-readout">
+                  <span>Click “Live Mute Mic” or “Switch Mic Source” to test real-time audio controls.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STAGE 4: NON-DESTRUCTIVE MULTI-CUT TRIM -->
+          <article class="feature-stage reverse" data-reveal>
+            <div class="stage-copy">
+              <div class="stage-badge">04 · Non-Destructive Multi-Cut Editor</div>
+              <h3>Cut Out Multiple Pauses &amp; Mistakes. Keep Your Original Untouched.</h3>
+              <p>The moment you hit Stop, Review opens automatically. Mark as many pauses, coughs, or retakes as you want to remove, fine-tune exact start/end timestamps, preview playback seamlessly skipping every cut, and export a clean H.264 MP4.</p>
+              <ul class="check-list">
+                <li>Remove multiple unwanted segments in one pass — no heavy timeline editor needed</li>
+                <li>Restore any individual cut or click Reset Trim at any time</li>
+                <li>Atomic safe export preserves your original recording file byte-for-byte</li>
+              </ul>
+              <div class="stage-controls">
+                <button id="toggle-cut-1" class="chip-btn" type="button">Restore Pause 1</button>
+                <button id="toggle-cut-2" class="chip-btn" type="button">Restore Pause 2</button>
+              </div>
+            </div>
+            <div class="stage-demo">
+              <div class="sim-canvas">
+                <div class="sim-bar">
+                  <span>Review Timeline — Live Cut-Skip Preview</span>
+                  <span class="sim-pill">Original Untouched</span>
+                </div>
+                <div class="trim-sim">
+                  <div class="trim-preview-screen">
+                    <div>
+                      <strong style="font-size:14px;">Product-Walkthrough-4K.mp4</strong>
+                      <div id="sim-trim-status" style="font-size:12px;color:#79f2e1;margin-top:4px;">Previewing kept moments…</div>
+                    </div>
+                    <span class="sim-pill">H.264 · AAC</span>
+                  </div>
+                  <div class="trim-bar-wrap" aria-label="Animated multi-cut timeline">
+                    <div class="seg keep" style="width:26%;">Keep</div>
+                    <div id="sim-cut-1" class="seg cut" style="width:16%;">Cut 1</div>
+                    <div class="seg keep" style="width:24%;">Keep</div>
+                    <div id="sim-cut-2" class="seg cut" style="width:14%;">Cut 2</div>
+                    <div class="seg keep" style="width:20%;">Keep</div>
+                    <div id="sim-playhead" class="playhead"></div>
+                  </div>
+                  <div class="trim-stats">
+                    <span id="sim-trim-readout">Original: 01:42 (Untouched) · Exported: 01:16</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STAGE 5: MENU BAR, HOTKEY & FLOATING CONTROL BAR -->
+          <article class="feature-stage" data-reveal>
+            <div class="stage-copy">
+              <div class="stage-badge">05 · Effortless Menu Bar Flow</div>
+              <h3>Start Anywhere with ⇧⌘R. Pause, Resume &amp; Mute Live.</h3>
+              <p>Screen Recorder stays out of your way in the menu bar. Press <strong>Command–Shift–R</strong> anywhere on macOS to start or stop — registered cleanly via Carbon without requesting Accessibility or Input Monitoring access — and control your session from a non-activating floating bar.</p>
+              <ul class="check-list">
+                <li><strong>⇧⌘R</strong> global start/stop hotkey + <strong>Escape</strong> cancels setup cleanly</li>
+                <li>Floating control bar lets you Pause, Resume, Mute mic, or Stop without stealing app focus</li>
+                <li>Safe Quit and sleep/display interruption protection preserve your recording cleanly</li>
+              </ul>
+              <div class="stage-controls">
+                <button id="sim-trigger-hotkey" class="chip-btn active" type="button">Press ⇧⌘R</button>
+              </div>
+            </div>
+            <div class="stage-demo">
+              <div class="sim-canvas">
+                <div class="sim-bar">
+                  <span>Zero Accessibility Permission Hotkey</span>
+                  <span id="sim-fb-badge" class="sim-pill coral">Recording Live</span>
+                </div>
+                <div class="hotkey-stage">
+                  <div id="sim-kbds" class="kbd-row" aria-label="Command Shift R shortcut">
+                    <span class="kbd">⇧</span>
+                    <span class="kbd">⌘</span>
+                    <span class="kbd">R</span>
+                  </div>
+                  <div class="floating-bar">
+                    <span class="rec-dot"></span>
+                    <span id="sim-fb-timer" style="font-variant-numeric:tabular-nums;">00:12</span>
+                    <button id="sim-fb-pause" class="fb-btn" type="button">Pause</button>
+                    <button class="fb-btn stop" type="button" onclick="document.getElementById('sim-trigger-hotkey').click()">Stop</button>
+                  </div>
+                </div>
+                <div class="sim-readout">
+                  <span>Try clicking “Press ⇧⌘R” or “Pause” on the floating bar above.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STAGE 6: SMART PRESETS & LOCAL STORAGE -->
+          <article class="feature-stage reverse" data-reveal>
+            <div class="stage-copy">
+              <div class="stage-badge">06 · Smart Presets, Recent Library &amp; Local Storage</div>
+              <h3>1-Click Presets, Full Folder Control &amp; Native macOS Share.</h3>
+              <p>Switch instantly between built-in setups or save your own named presets (capture mode, quality, mic, system audio, and camera). Choose any local or external folder with live disk-space checks, browse Recent Recordings, reveal in Finder, or share via AirDrop and Messages.</p>
+              <ul class="check-list">
+                <li>Built-in presets: <strong>Screen Only</strong>, <strong>Narrated Demo</strong>, and <strong>Presentation</strong> + unlimited custom Saved Presets</li>
+                <li>Changing storage folder applies to new recordings only — existing files are never moved</li>
+                <li>Recent Recordings library: Reopen in Review, Rename, Reveal in Finder, Share, or Trash</li>
+              </ul>
+              <div class="stage-controls" role="group" aria-label="Preset demo">
+                <button class="chip-btn" type="button" data-preset="screen">Screen Only</button>
+                <button class="chip-btn" type="button" data-preset="demo">Narrated Demo</button>
+                <button class="chip-btn" type="button" data-preset="presentation">Presentation</button>
+                <button class="chip-btn active" type="button" data-preset="custom">4K iPhone Walkthrough</button>
+              </div>
+            </div>
+            <div class="stage-demo">
+              <div class="sim-canvas">
+                <div class="sim-bar">
+                  <span>Settings → Presets &amp; Storage</span>
+                  <span class="sim-pill">Sandboxed Local Storage</span>
+                </div>
+                <div class="preset-preview">
+                  <div class="preset-grid-pills">
+                    <div class="p-box"><small>Target Mode</small><strong id="pr-target">Single App</strong></div>
+                    <div class="p-box"><small>Quality Ceiling</small><strong id="pr-quality">4K · 30 fps</strong></div>
+                    <div class="p-box"><small>Audio Mix</small><strong id="pr-audio">iPhone Mic + System Audio</strong></div>
+                    <div class="p-box"><small>Camera Overlay</small><strong id="pr-camera">iPhone 4K Continuity</strong></div>
+                  </div>
+                  <div class="p-box">
+                    <div style="display:flex;justify-content:space-between;font-size:12px;">
+                      <strong>~/Recordings (Local Destination)</strong>
+                      <span style="color:#5eead4;">184 GB Free · Ready</span>
+                    </div>
+                    <div class="disk-bar"><div class="disk-fill"></div></div>
+                  </div>
+                </div>
+                <div class="sim-readout">
+                  <span>Export H.264 MP4 · Reveal in Finder · Native macOS Share Sheet</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP-BY-STEP INTERACTIVE TUTORIALS -->
+    <section id="tutorials">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Step-by-Step Tutorials</p>
+          <h2>Master every feature in 60 seconds.</h2>
+          <p class="lead">Pick a workflow below for a clear, friendly walkthrough — or open the full <a href="./tutorials/">Tutorials &amp; Guides page</a>.</p>
+        </div>
+
+        <div class="tutorial-tabs" role="tablist" aria-label="Feature tutorials">
+          <button class="chip-btn active" type="button" role="tab" aria-selected="true" data-tut-tab="continuity">iPhone 4K Continuity Camera &amp; Mic</button>
+          <button class="chip-btn" type="button" role="tab" aria-selected="false" data-tut-tab="quickstart">First 4K Walkthrough</button>
+          <button class="chip-btn" type="button" role="tab" aria-selected="false" data-tut-tab="isolation">Isolate One App</button>
+          <button class="chip-btn" type="button" role="tab" aria-selected="false" data-tut-tab="audio">System Audio + Mic</button>
+          <button class="chip-btn" type="button" role="tab" aria-selected="false" data-tut-tab="trim">Multi-Cut Trim</button>
+          <button class="chip-btn" type="button" role="tab" aria-selected="false" data-tut-tab="presets">Presets &amp; Local Folders</button>
+        </div>
+
+        <!-- Tutorial 1: iPhone Continuity Camera & Mic -->
+        <div class="tut-panel active" data-tut-panel="continuity">
+          <div>
+            <h3>Use Your iPhone as a Wireless 4K Camera &amp; Mic (Continuity / Handoff)</h3>
+            <p class="lead" style="font-size:15.5px;margin-bottom:8px;">Turn your iPhone’s main camera and microphone into a crisp wireless studio webcam inside Screen Recorder — with zero cables or third-party phone apps.</p>
+            <ol class="step-list">
+              <li><div><strong>Keep iPhone &amp; Mac ready for Apple Continuity</strong><span>Sign into the same Apple Account on both devices, keep Wi-Fi and Bluetooth on, enable <em>Continuity Camera</em> on iPhone (Settings → General → AirPlay &amp; Continuity), and place your locked iPhone horizontally near your Mac.</span></div></li>
+              <li><div><strong>Select your iPhone in Screen Recorder</strong><span>Open Screen Recorder from the menu bar, toggle <strong>Selfie Camera</strong> on, and pick your iPhone from the Camera picker. Want crystal-clear voice too? Pick your iPhone from the <strong>Microphone</strong> picker as well!</span></div></li>
+              <li><div><strong>Style and position your bubble live</strong><span>Choose <strong>Circle</strong> or <strong>Rounded</strong>, toggle <strong>Mirror</strong> if preferred, resize it, and drag your camera bubble to any corner — even while recording.</span></div></li>
+              <li><div><strong>Record in up to 4K</strong><span>Choose 4K quality and hit <strong>Record</strong> (or press <strong>⇧⌘R</strong>). Your live preview matches the final exported MP4 1:1.</span></div></li>
+            </ol>
+          </div>
+          <div class="tut-visual">
+            <img src="./assets/isolation-pip.jpg" alt="iPhone Continuity Camera selfie overlay during a Mac recording" loading="lazy" />
+            <div class="pro-tip"><strong>Pro Tip:</strong> Continuity Camera works over Wi-Fi wirelessly or plugged in via USB-C for zero battery drain during long tutorials and courses.</div>
+          </div>
+        </div>
+
+        <!-- Tutorial 2: Quickstart -->
+        <div class="tut-panel" data-tut-panel="quickstart">
+          <div>
+            <h3>Record Your First 4K Walkthrough in 60 Seconds</h3>
+            <ol class="step-list">
+              <li><div><strong>Open from the Menu Bar</strong><span>Click the Screen Recorder capture-frame icon in the top-right macOS menu bar.</span></div></li>
+              <li><div><strong>Pick Screen, App, or Region &amp; Quality</strong><span>Choose what to record and pick <strong>1080p</strong>, <strong>1440p</strong>, or <strong>4K</strong> (quality acts as a ceiling — your crisp source resolution is never upscaled).</span></div></li>
+              <li><div><strong>Start with Record or ⇧⌘R</strong><span>Enable System Audio, Microphone, or Selfie Camera if needed, check the live preview, and press <strong>Record</strong> or <strong>Command–Shift–R</strong>.</span></div></li>
+              <li><div><strong>Stop, Review &amp; Export MP4</strong><span>Click <strong>Stop</strong> (or press <strong>⇧⌘R</strong>). Review opens right away so you can trim pauses, click <strong>Export…</strong>, <strong>Reveal in Finder</strong>, or <strong>Share…</strong>.</span></div></li>
+            </ol>
+          </div>
+          <div class="tut-visual">
+            <img src="./assets/hero-4k.jpg" alt="Screen Recorder 4K capture popover" loading="lazy" />
+            <div class="pro-tip"><strong>Pro Tip:</strong> Press <strong>Escape</strong> anytime before recording starts to cancel preparation cleanly.</div>
+          </div>
+        </div>
+
+        <!-- Tutorial 3: App Isolation -->
+        <div class="tut-panel" data-tut-panel="isolation">
+          <div>
+            <h3>Record One App Cleanly (Hide Desktop Clutter)</h3>
+            <ol class="step-list">
+              <li><div><strong>Switch Capture to “App”</strong><span>Click the <strong>App</strong> segment in the menu bar popover.</span></div></li>
+              <li><div><strong>Pick your target app</strong><span>Select any open app from the dropdown (click <strong>Refresh</strong> if you just opened a new app).</span></div></li>
+              <li><div><strong>Verify the live Capture Preview</strong><span>Screen Recorder captures all windows of that app across connected displays while automatically hiding your wallpaper, desktop icons, and other apps.</span></div></li>
+              <li><div><strong>Hit Record</strong><span>Even if another window pops up nearby, your recording stays cleanly focused on your selected app.</span></div></li>
+            </ol>
+          </div>
+          <div class="tut-visual">
+            <img src="./assets/isolation-pip.jpg" alt="Single app isolation recording preview" loading="lazy" />
+            <div class="pro-tip"><strong>Pro Tip:</strong> Pair Single App mode with your circular Selfie Camera for instant, clutter-free product walkthroughs.</div>
+          </div>
+        </div>
+
+        <!-- Tutorial 4: System Audio + Mic -->
+        <div class="tut-panel" data-tut-panel="audio">
+          <div>
+            <h3>Capture System Audio + Voice (Zero Virtual Drivers)</h3>
+            <ol class="step-list">
+              <li><div><strong>Toggle System Audio</strong><span>Turn on <strong>System Audio</strong> to record browser videos, app sounds, or meeting playback natively via ScreenCaptureKit.</span></div></li>
+              <li><div><strong>Pick your Microphone</strong><span>Turn on <strong>Microphone</strong> and select your Mac mic, USB mic, AirPods, or iPhone Continuity Microphone.</span></div></li>
+              <li><div><strong>Check the live input meter</strong><span>Speak a test phrase — watch the live level meter respond before you hit Record.</span></div></li>
+              <li><div><strong>Mute live anytime</strong><span>Click <strong>Mute</strong> on the floating control bar during recording if you need to cough or pause speaking while system audio keeps playing.</span></div></li>
+            </ol>
+          </div>
+          <div class="tut-visual">
+            <img src="./assets/audio-studio.jpg" alt="Native system audio and microphone recording" loading="lazy" />
+            <div class="pro-tip"><strong>Zero setup headaches:</strong> No BlackHole, Loopback, or Multi-Output Device hacks required — it works right out of the box on macOS 15+.</div>
+          </div>
+        </div>
+
+        <!-- Tutorial 5: Multi-Cut Trim -->
+        <div class="tut-panel" data-tut-panel="trim">
+          <div>
+            <h3>Cut Out Multiple Pauses Without Touching Your Original</h3>
+            <ol class="step-list">
+              <li><div><strong>Mark your first unwanted moment</strong><span>In Review, scrub to the start of a pause or retake and mark the removal start and end.</span></div></li>
+              <li><div><strong>Add more cuts if needed</strong><span>Repeat for every false start or dead air section — green spans stay, red spans are omitted.</span></div></li>
+              <li><div><strong>Fine-tune or Restore</strong><span>Adjust exact start/end seconds, click <strong>Restore</strong> to keep a cut again, or <strong>Reset Trim</strong> anytime.</span></div></li>
+              <li><div><strong>Preview &amp; Export</strong><span>Hit Play to watch the playhead skip cleanly across cuts, then click <strong>Export…</strong> to save a brand-new H.264 MP4 while your original file stays untouched.</span></div></li>
+            </ol>
+          </div>
+          <div class="tut-visual">
+            <img src="./assets/trim-4k.jpg" alt="Multi-cut non-destructive trim timeline in Screen Recorder" loading="lazy" />
+            <div class="pro-tip"><strong>Safety built in:</strong> Screen Recorder uses atomic export and never overwrites your original recording file.</div>
+          </div>
+        </div>
+
+        <!-- Tutorial 6: Presets & Storage -->
+        <div class="tut-panel" data-tut-panel="presets">
+          <div>
+            <h3>Save 1-Click Presets &amp; Control Local Folders</h3>
+            <ol class="step-list">
+              <li><div><strong>Open Settings → Presets</strong><span>Try built-in <em>Screen Only</em> (1080p), <em>Narrated Demo</em> (1080p + Mic), or <em>Presentation</em> (1440p + Mic + System Audio).</span></div></li>
+              <li><div><strong>Save your own custom setup</strong><span>Configure your favorite 4K + iPhone Continuity + System Audio setup, click <strong>Save Current…</strong>, and give it a name for 1-click recall anytime.</span></div></li>
+              <li><div><strong>Pick your local folder in Settings → Storage</strong><span>Use the default container folder or click <strong>Change Folder…</strong> to save to any local or external drive. Live disk-space checks warn you before storage runs low.</span></div></li>
+              <li><div><strong>Reopen or Share from Recent</strong><span>Click <strong>Recent</strong> to reopen past takes in Review, rename them, Reveal in Finder, or send via the native macOS Share sheet.</span></div></li>
+            </ol>
+          </div>
+          <div class="tut-visual">
+            <img src="./assets/local-private.jpg" alt="Local private storage and Finder integration" loading="lazy" />
+            <div class="pro-tip"><strong>Zero surprise file moves:</strong> Changing your storage folder only affects new recordings — earlier files always stay right where you saved them.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCESSIBILITY & PRIVACY -->
+    <section>
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">Private &amp; Accessible by Design</p>
+          <h2>Zero cloud. Zero tracking. Published Mac Accessibility.</h2>
+          <p class="lead">Your screen holds code, customer data, and private messages. Screen Recorder runs 100% locally on your Mac with Apple’s official <strong>Data Not Collected</strong> privacy label.</p>
+        </div>
+        <div class="badge-grid" data-reveal>
+          <div class="mini-card">
+            <h3>Data Not Collected</h3>
+            <p>No account, no analytics SDK, no ad trackers, and zero network uploads — ever.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Dark Interface</h3>
+            <p>Full native macOS Dark and Light Mode across popover, Review, Recent, and Settings.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Sufficient Contrast &amp; Labels</h3>
+            <p>Differentiates states without color alone using clear SF Symbols, text labels, and numeric timestamps.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Reduced Motion</h3>
+            <p>Respects macOS Reduce Motion system preferences throughout the interface.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON & PRICING -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">Transparent Pricing</p>
+          <h2>Try everything free for 30 days. Then pay once.</h2>
+          <p class="lead">No recurring monthly rent. No watermarks during your trial. No hidden cloud lock-in.</p>
+        </div>
+
+        <div class="compare-wrap" data-reveal>
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>What Matters</th>
+                <th class="hl">Screen Recorder</th>
+                <th>Typical Subscription Cloud Recorders</th>
+                <th>Heavy Studio Editors</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pricing Model</td>
+                <td class="hl">Free 30-Day Trial → $14.99 Once</td>
+                <td>$12–$29 / month forever</td>
+                <td>$89–$299+ or annual renewal</td>
+              </tr>
+              <tr>
+                <td>System Audio Without Virtual Drivers</td>
+                <td class="hl">✓ Built-in (ScreenCaptureKit)</td>
+                <td>Often requires extensions</td>
+                <td>Often requires plugin/driver</td>
+              </tr>
+              <tr>
+                <td>iPhone Continuity Camera (4K Wireless)</td>
+                <td class="hl">✓ Native macOS support</td>
+                <td>Varies / Browser limited</td>
+                <td>Complex setup</td>
+              </tr>
+              <tr>
+                <td>Multi-Cut Trim (Original Untouched)</td>
+                <td class="hl">✓ Instant right after Stop</td>
+                <td>Cloud-only processing</td>
+                <td>Full NLE project overhead</td>
+              </tr>
+              <tr>
+                <td>Privacy &amp; Memory Footprint</td>
+                <td class="hl">100% Local · ~90 MB RAM</td>
+                <td>Cloud upload + Electron RAM</td>
+                <td>Heavy RAM / GPU load</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pricing-grid" data-reveal>
+          <div class="price-card">
+            <span class="sim-pill">Start Free</span>
+            <h3 style="margin-top:14px;">30-Day Full Trial</h3>
+            <div class="price-num">Free</div>
+            <p style="color:var(--muted);margin:0 0 20px;">Every single feature unlocked for 30 full days. No auto-renewal.</p>
+            <ul class="check-list">
+              <li>Up to 4K capture, Single App isolation &amp; Custom Region</li>
+              <li>iPhone Continuity Camera (4K), System Audio &amp; Microphone</li>
+              <li>Non-destructive multi-cut trim &amp; local MP4 export</li>
+              <li>Zero watermarks &amp; zero recording time limits</li>
+              <li>Saved files always stay accessible in Finder after Day 30</li>
+            </ul>
+            <a class="btn-secondary" style="width:100%;" href="https://apps.apple.com/us/app/id6826491589?mt=12">Download Free on Mac App Store</a>
+          </div>
+
+          <div class="price-card featured">
+            <span class="sim-pill" style="background:rgba(251,191,36,.16);border-color:rgba(251,191,36,.44);color:#fde68a;">Pay Once · Own Forever</span>
+            <h3 style="margin-top:14px;">Lifetime Screen Recorder Unlock</h3>
+            <div class="price-num">$14.99</div>
+            <p style="color:var(--muted);margin:0 0 20px;">Single Mac App Store one-time purchase. Zero subscriptions ever.</p>
+            <ul class="check-list">
+              <li>Permanent unlimited 4K recording, trimming &amp; export</li>
+              <li>Supports Apple Family Sharing across your household</li>
+              <li>Restore Purchases anytime with your Apple Account</li>
+              <li>Earlier paid 1.0 / 1.0.1 buyers unlocked automatically</li>
+              <li>100% local &amp; private — Apple “Data Not Collected”</li>
+            </ul>
+            <a class="btn-primary" style="width:100%;" href="https://apps.apple.com/us/app/id6826491589?mt=12">Get Screen Recorder on Mac App Store</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 Gaurav Pandey · Screen Recorder</span>
-    <span><a href="./support/">Support</a> · <a href="./privacy/">Privacy Policy</a> · <a href="mailto:gaurav17p@gmail.com?subject=Screen%20Recorder%20Support">gaurav17p@gmail.com</a></span>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Gaurav Pandey · Screen Recorder for macOS 15+</span>
+      <div class="footer-links">
+        <a href="./tutorials/">Tutorials</a>
+        <a href="./support/">Support &amp; FAQ</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="mailto:gaurav17p@gmail.com?subject=Screen%20Recorder%20Support">gaurav17p@gmail.com</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>

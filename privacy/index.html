@@ -6,64 +6,86 @@
   <title>Privacy Policy — Screen Recorder</title>
   <meta name="description" content="How Screen Recorder handles recording permissions, local files, Apple App Store services, and support correspondence." />
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../app.js" defer></script>
 </head>
 <body>
-  <header>
-    <a class="brand" href="../">
-      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-        <rect width="32" height="32" rx="8" fill="#0d4b54" />
-        <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 7H7v5M20 7h5v5M25 20v5h-5M12 25H7v-5" />
-        </g>
-        <circle cx="16" cy="16" r="4.4" fill="#ff453a" />
-      </svg>
-      Screen Recorder
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="../">Overview</a>
-      <a href="../support/">Support</a>
-      <a href="../privacy/">Privacy</a>
-    </nav>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0d4b54" />
+          <g fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 7H7v5M20 7h5v5M25 20v5h-5M12 25H7v-5" />
+          </g>
+          <circle cx="16" cy="16" r="4.4" fill="#ff453a" />
+        </svg>
+        Screen Recorder
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../#features">Features</a>
+        <a href="../#pricing">Pricing</a>
+        <a href="../tutorials/">Guides</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/" aria-current="page">Privacy</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">☀️</button>
+        <a class="btn-sm" href="https://apps.apple.com/us/app/id6826491589?mt=12">Download Free</a>
+      </div>
+    </div>
   </header>
 
   <main>
-    <p class="eyebrow"><span class="eyebrow-dot"></span> Privacy policy · 16 December 2026</p>
-    <h1>Your recordings stay with you.</h1>
-    <p class="lead">Screen Recorder records, saves, reviews, trims, and exports media locally on your Mac. The developer does not receive your recordings through the app.</p>
-
     <section>
-      <h2>Who provides the app</h2>
-      <p>Screen Recorder is provided by Gaurav Pandey. For privacy or support questions, email <a href="mailto:gaurav17p@gmail.com?subject=Screen%20Recorder%20Privacy">gaurav17p@gmail.com</a>.</p>
+      <div class="container-narrow">
+        <p class="eyebrow"><span class="rec-dot"></span> Privacy policy · 16 December 2026</p>
+        <h1>Your recordings stay with you.</h1>
+        <p class="lead">Screen Recorder records, saves, reviews, trims, and exports media locally on your Mac. The developer does not receive your recordings through the app.</p>
 
-      <h2>Screen, camera, and audio access</h2>
-      <p>The app uses only the screen, system audio, camera, and microphone permissions you allow in macOS for the recording sources you choose. You can record without camera or microphone, and change these permissions at any time in System Settings. Native Continuity Camera is provided by Apple and depends on your device settings.</p>
+        <div class="price-card" style="margin-top:28px;">
+          <h2 style="margin-top:0;">Who provides the app</h2>
+          <p style="color:var(--muted);">Screen Recorder is provided by Gaurav Pandey. For privacy or support questions, email <a href="mailto:gaurav17p@gmail.com?subject=Screen%20Recorder%20Privacy">gaurav17p@gmail.com</a>.</p>
 
-      <h2>Local files and settings</h2>
-      <p>Recordings and exported videos are stored in the local destinations you choose or the app’s displayed default folder. Library metadata, trim edits, and preferences are stored locally on your Mac. Storage access is used to save and reopen your files, and disk-space checks help avoid failed recordings. The app does not upload these files or metadata to any developer-operated server.</p>
+          <h2>Screen, camera, and audio access</h2>
+          <p style="color:var(--muted);">The app uses only the screen, system audio, camera, and microphone permissions you allow in macOS for the recording sources you choose. You can record without camera or microphone, and change these permissions at any time in System Settings. Native Continuity Camera and Continuity Microphone are provided by Apple and depend on your device settings.</p>
 
-      <h2>No tracking or analytics service</h2>
-      <p>Screen Recorder contains no advertising SDK, tracking system, third-party analytics service, cloud recording service, or developer-operated user account. The developer does not collect personal data from the app automatically.</p>
+          <h2>Local files and settings</h2>
+          <p style="color:var(--muted);">Recordings and exported videos are stored in the local destinations you choose or the app’s displayed default folder. Library metadata, trim edits, and preferences are stored locally on your Mac. Storage access is used to save and reopen your files, and disk-space checks help avoid failed recordings. The app does not upload these files or metadata to any developer-operated server.</p>
 
-      <h2>Apple services and sharing</h2>
-      <p>Apple manages Mac App Store downloads, the free 30-day trial, the one-time Lifetime Screen Recorder Unlock in-app purchase, Family Sharing, and purchase verification under Apple’s own policies. If you choose a destination in the macOS sharing sheet, that service handles the file you choose to share under its policies. Screen Recorder never selects a recipient or sends a recording automatically.</p>
+          <h2>No tracking or analytics service</h2>
+          <p style="color:var(--muted);">Screen Recorder contains no advertising SDK, tracking system, third-party analytics service, cloud recording service, or developer-operated user account. The developer does not collect personal data from the app automatically.</p>
 
-      <h2>Support correspondence</h2>
-      <p>If you email support, the developer receives your email address and the information you choose to include, and uses it solely to respond to your request. Your email provider also processes that correspondence. Please send only the details needed to diagnose the issue and avoid sending private recordings, passwords, or payment information.</p>
+          <h2>Apple services and sharing</h2>
+          <p style="color:var(--muted);">Apple manages Mac App Store downloads, the free 30-day trial, the one-time Lifetime Screen Recorder Unlock in-app purchase, Family Sharing, and purchase verification under Apple’s own policies. If you choose a destination in the macOS sharing sheet, that service handles the file you choose to share under its policies. Screen Recorder never selects a recipient or sends a recording automatically.</p>
 
-      <h2>Your choices</h2>
-      <p>You control all local recording and export files and may delete them using the app or Finder. You may revoke screen, camera, or microphone permissions in macOS System Settings at any time. Contact support for questions about information you have sent by email.</p>
+          <h2>Support correspondence</h2>
+          <p style="color:var(--muted);">If you email support, the developer receives your email address and the information you choose to include, and uses it solely to respond to your request. Your email provider also processes that correspondence. Please send only the details needed to diagnose the issue and avoid sending private recordings, passwords, or payment information.</p>
 
-      <h2>This website</h2>
-      <p>These pages do not include analytics scripts, advertising, forms, or tracking cookies. The hosting provider may process standard network connection logs needed to serve the pages under its own policies. Following an external link or email link may involve another provider.</p>
+          <h2>Your choices</h2>
+          <p style="color:var(--muted);">You control all local recording and export files and may delete them using the app or Finder. You may revoke screen, camera, or microphone permissions in macOS System Settings at any time. Contact support for questions about information you have sent by email.</p>
 
-      <h2>Changes</h2>
-      <p>This page will be updated if the app’s privacy practices change. The date above identifies this policy version.</p>
+          <h2>This website</h2>
+          <p style="color:var(--muted);">These pages do not include analytics scripts, advertising, forms, or tracking cookies. The theme preference uses temporary browser session storage only. The hosting provider may process standard network connection logs needed to serve the pages under its own policies. Following an external link or email link may involve another provider.</p>
+
+          <h2>Changes</h2>
+          <p style="color:var(--muted);">This page will be updated if the app’s privacy practices change. The date above identifies this policy version.</p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 Gaurav Pandey · Screen Recorder</span>
-    <span><a href="../">Overview</a> · <a href="../support/">Support</a> · <a href="mailto:gaurav17p@gmail.com?subject=Screen%20Recorder%20Support">Contact support</a></span>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Gaurav Pandey · Screen Recorder</span>
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="../tutorials/">Tutorials</a>
+        <a href="../support/">Support &amp; FAQ</a>
+        <a href="mailto:gaurav17p@gmail.com?subject=Screen%20Recorder%20Support">Contact support</a>
+      </div>
+    </div>
   </footer>
 </body>
 </html>
