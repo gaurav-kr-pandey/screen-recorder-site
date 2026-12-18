@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Tutorials &amp; Guides — Screen Recorder</title>
-  <meta name="description" content="Step-by-step tutorials for Screen Recorder on macOS 15+: iPhone 4K Continuity Camera &amp; Mic setup, Single App isolation, System Audio without virtual drivers, Multi-Cut Trimming, and Smart Presets." />
+  <meta name="description" content="Step-by-step tutorials for Screen Recorder on macOS 15+: iPhone Continuity Camera &amp; Mic setup, Single App isolation, System Audio without virtual drivers, non-destructive moment removal, and Presets." />
   <link rel="stylesheet" href="../styles.css" />
   <script src="../app.js" defer></script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d4b54'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7H7v5M20 7h5v5M25 20v5h-5M12 25H7v-5'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='4.4' fill='%23ff453a'/%3E%3C/svg%3E" />
@@ -43,7 +43,7 @@
       <div class="container-narrow">
         <p class="eyebrow"><span class="rec-dot"></span> Complete User Guides</p>
         <h1>Every workflow, explained simply.</h1>
-        <p class="lead">From using your iPhone as a wireless 4K camera and microphone via Apple Continuity to cutting multiple pauses non-destructively — follow these quick step-by-step guides.</p>
+        <p class="lead">From using your iPhone wirelessly via Apple Continuity Camera &amp; Mic to removing multiple pauses non-destructively — follow these quick step-by-step guides using exact in-app controls.</p>
       </div>
     </section>
 
@@ -51,13 +51,13 @@
       <div class="container-narrow feature-stack">
         <article id="continuity" class="price-card" data-reveal>
           <div class="stage-badge">Guide 01 · Highlight Feature</div>
-          <h2>Use Your iPhone as a Wireless 4K Camera &amp; Microphone (Continuity Camera / Handoff)</h2>
-          <p style="color:var(--muted);">Skip grainy built-in laptop webcams and extra phone apps. Screen Recorder natively discovers your iPhone through Apple’s built-in <strong>Continuity Camera</strong> and <strong>Continuity Microphone</strong>.</p>
+          <h2>Use Your iPhone via Apple Continuity Camera &amp; Microphone</h2>
+          <p style="color:var(--muted);">Skip grainy built-in laptop webcams and extra phone apps. Screen Recorder natively discovers your iPhone through Apple’s built-in <strong>Continuity Camera</strong> and <strong>Microphone</strong> pickers.</p>
           <ol class="step-list">
             <li><div><strong>Check Apple Continuity prerequisites</strong><span>Ensure both your Mac (macOS 15+) and iPhone are signed into the same Apple Account with two-factor authentication, Wi-Fi and Bluetooth enabled, and <em>Settings → General → AirPlay &amp; Continuity → Continuity Camera</em> turned on on your iPhone.</span></div></li>
             <li><div><strong>Mount or prop your iPhone near your Mac</strong><span>Lock your iPhone screen and place it horizontally (landscape) on a stand or mount near your Mac — or connect via USB-C for uninterrupted battery power during long recordings.</span></div></li>
-            <li><div><strong>Choose your iPhone inside Screen Recorder</strong><span>Click the Screen Recorder menu bar icon, toggle <strong>Selfie Camera</strong> on, and pick your iPhone in the Camera dropdown. To also record studio-clear voice from your iPhone, toggle <strong>Microphone</strong> on and select your iPhone in the Microphone picker.</span></div></li>
-            <li><div><strong>Customize Circle/Rounded shape, Mirror &amp; Placement</strong><span>Pick <strong>Circle</strong> or <strong>Rounded</strong>, adjust size, toggle Mirror if desired, and drag the overlay anywhere on screen — even across displays during an active recording.</span></div></li>
+            <li><div><strong>Choose your iPhone inside Screen Recorder</strong><span>Click the Screen Recorder menu bar icon, toggle <strong>Selfie Camera</strong> on, and pick your iPhone in the <strong>Camera</strong> dropdown. To also record clear voice from your iPhone, toggle <strong>Microphone</strong> on and select your iPhone in the <strong>Microphone</strong> picker.</span></div></li>
+            <li><div><strong>Customize Circle / Square, Mirror Camera &amp; Live Visibility</strong><span>Pick <strong>Circle</strong> or <strong>Square</strong>, toggle <strong>Mirror Camera</strong>, drag or resize the overlay (or click <strong>Reset Size</strong>), and use <strong>Hide Camera / Show Camera</strong> and <strong>Camera Layout</strong> in the floating bar while recording.</span></div></li>
           </ol>
         </article>
 
@@ -77,8 +77,8 @@
           <h2>Record System Audio + Microphone Without Virtual Audio Drivers</h2>
           <ol class="step-list">
             <li><div><strong>Enable System Audio</strong><span>Turn on <strong>System Audio</strong> in the menu bar popover or Settings → Recording. Powered natively by Apple ScreenCaptureKit — no BlackHole, Loopback, or audio routing plugins needed.</span></div></li>
-            <li><div><strong>Enable Microphone &amp; verify live meter</strong><span>Turn on <strong>Microphone</strong>, pick any connected input (Mac mic, USB mic, AirPods, or iPhone), and confirm the live audio level meter moves when you speak.</span></div></li>
-            <li><div><strong>Use Live Mic Mute &amp; Pause during capture</strong><span>During recording, click <strong>Mute</strong> on the floating control bar to silence your mic instantly without stopping video, or click <strong>Pause / Resume</strong> whenever you need a break.</span></div></li>
+            <li><div><strong>Enable Microphone &amp; verify the live level meter</strong><span>Before recording, turn on <strong>Microphone</strong>, pick any connected input (Mac mic, USB mic, AirPods, or iPhone), and confirm the horizontal input level bar responds when you speak.</span></div></li>
+            <li><div><strong>Use Mute / Unmute &amp; Pause during capture</strong><span>During recording, click <strong>Mute</strong> / <strong>Unmute</strong> on the floating recording bar (or inside the menu bar popover) to silence your mic without stopping video or system audio, or click <strong>Pause</strong> / <strong>Resume</strong> whenever you need a break.</span></div></li>
           </ol>
         </article>
 
@@ -87,19 +87,19 @@
           <h2>Remove Multiple Pauses &amp; Export a Clean Local MP4</h2>
           <ol class="step-list">
             <li><div><strong>Review opens automatically after Stop</strong><span>You can also reopen any past take from <strong>Recent Recordings</strong> or the menu bar’s <em>Reopen Last Recording</em> command.</span></div></li>
-            <li><div><strong>Mark multiple sections to remove</strong><span>Scrub to a pause or mistake and mark Start and End. Repeat for as many moments as you want. Fine-tune numeric seconds, click <strong>Restore</strong> on any single cut, or click <strong>Reset Trim</strong>.</span></div></li>
-            <li><div><strong>Preview what stays</strong><span>Press Play — the preview automatically jumps over red removed sections so you can verify smooth pacing before exporting.</span></div></li>
+            <li><div><strong>Use “Remove a Moment” for each pause or mistake</strong><span>Scrub to where a pause begins, click <strong>Remove a Moment</strong>, scrub to where it ends, and click <strong>Remove Moment</strong>. Repeat with <strong>Remove Another Moment</strong>. Click any removed chip to drag handles, edit exact <strong>From (s)</strong> / <strong>To (s)</strong> seconds, click <strong>Restore</strong>, or click <strong>Reset Trim</strong>.</span></div></li>
+            <li><div><strong>Preview with “Skip removed moments”</strong><span>Keep <strong>Skip removed moments</strong> checked and press Play — preview automatically skips red <strong>Remove</strong> spans so you can verify smooth pacing before exporting.</span></div></li>
             <li><div><strong>Export safely or Share directly</strong><span>Click <strong>Export…</strong> to write a standard H.264 MP4 + AAC file (leaving your original recording untouched), click <strong>Reveal in Finder</strong>, or use the native macOS <strong>Share…</strong> sheet.</span></div></li>
           </ol>
         </article>
 
         <article id="presets" class="price-card" data-reveal>
           <div class="stage-badge">Guide 05 · Presets &amp; Local Storage</div>
-          <h2>Save 1-Click Presets &amp; Manage Recording Folders</h2>
+          <h2>Apply Presets &amp; Manage Local Recording Folders</h2>
           <ol class="step-list">
-            <li><div><strong>Built-in &amp; Custom Named Presets</strong><span>Open <strong>Settings → Presets</strong> to apply <em>Screen Only</em> (1080p), <em>Narrated Demo</em> (1080p + Mic), or <em>Presentation</em> (1440p + Mic + System Audio), or click <strong>Save Current…</strong> to save unlimited custom named presets.</span></div></li>
-            <li><div><strong>Choose any local or external folder</strong><span>Open <strong>Settings → Storage</strong> to use the managed default folder or click <strong>Change Folder…</strong>. Live disk-space checks help prevent failed recordings, and changing folders never moves existing recordings.</span></div></li>
-            <li><div><strong>Reconnect external drives cleanly</strong><span>If a saved external folder is temporarily disconnected, click <strong>Reconnect…</strong> in Settings → Storage once the drive is back.</span></div></li>
+            <li><div><strong>Built-in &amp; Saved Custom Presets</strong><span>Open <strong>Settings → Presets</strong>, select built-in <em>Screen Only</em> (1080p, audio off), <em>Narrated Demo</em> (1080p + Mic), or <em>Presentation</em> (1440p + Mic + System Audio), and click <strong>Apply Preset</strong> (built-in presets keep your current target and camera). Or click <strong>Save Current…</strong> to save a full named preset with <strong>Rename…</strong> and <strong>Delete…</strong>.</span></div></li>
+            <li><div><strong>Choose any unsynced local or external folder</strong><span>Open <strong>Settings → Storage</strong> to use the default folder or click <strong>Change Folder…</strong> (synced cloud folders such as iCloud Drive are rejected to prevent recording corruption). Live space checks help avoid failed recordings, and changing folders never moves existing recordings.</span></div></li>
+            <li><div><strong>Reconnect external drives cleanly</strong><span>If a saved external folder is temporarily disconnected, click <strong>Reconnect Existing Folder…</strong> or <strong>Reconnect…</strong> in Settings → Storage once the drive is back.</span></div></li>
           </ol>
         </article>
       </div>
